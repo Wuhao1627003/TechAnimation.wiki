@@ -9,3 +9,5 @@ Today we visited the Motion Capture Lab, and Justin, the staff there, demonstrat
 1.27
 Today we talked about using Jacobians to approximate smooth motion given source, target, and degrees of freedom. We have to use many degrees of approximations, like approximating curves as lines by assuming small angles, and approximating solutions to linear systems by pseudo-inverses and even transposes of the Jacobians. But because we are working at a really short time scale, the accumulated effects seem pretty realistic.
 
+1.29
+Today we were introduced to our first mini project, and learned about some alternative IK techniques like Cyclic-Coordinate Descent and FABRIK. I’m particularly impressed by FABRIK’s concise approach and the smooth results it achieved compared to CCD and Jacobian approaches, and look forward to reading about how it resolves cases with constraints.

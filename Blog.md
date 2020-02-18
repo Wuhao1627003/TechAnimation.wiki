@@ -14,3 +14,17 @@ Today we were introduced to our first mini-project and learned about some altern
 
 2.3
 Today we mainly covered representations of 3D rotations: Euler angles and quaternions, as well as some implementations of motion editing, like pre-computing paths to the goal, and fitting known gestures by b-splines. These interpolations seem not too hard, but it's still impressive that the algorithm can run so fast, even accommodating to dynamic changes in obstacle locations.
+
+2.5
+Today we learned how motions can be modified by convoluting with other functions, to exaggerate or smooth a given motion. This technique makes me think of keyframing: what if we just take the original motion to be the linear interpolation of the 2 poses, and directly apply convolution to that? The "cartoon animation filter" is also impressive as a seemingly almighty tool, which makes sense as you can tune many parameters that make motions seem more natural.
+
+2.10
+Today we learned about linear blend skinning vs dual quaternion blend skinning. The power of quaternions (now 2 of them) keep amaze me: like gimble lock introduced by Euler angles and rotation matrices, linear interpolation for skinning also has artifacts like the candy-wrapper effect, and introducing more variables to form dual quaternions completely eliminates the issue. Computations may be a bit harder, but the interpolation seems far more natural.
+
+2.12
+Paper presentations
+
+2.17
+Mini-project 1 demo
+
+

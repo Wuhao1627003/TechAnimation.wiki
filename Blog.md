@@ -27,4 +27,6 @@ Paper presentations
 2.17
 Mini-project 1 demo
 
+2.19
+Today we talked about the simulation of particle movements using position, velocity, momentum and angular momentum. I already learned about this process in 15462, but was surprised to learn about the different integrators introduced today, especially Verlet and RK4. I'd like to know more about how they behave differently than Symplectic Euler. The cloth simulations also amazed me, and seem nontrivial.
 

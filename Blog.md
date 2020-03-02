@@ -35,3 +35,4 @@ Today we talked more about how cloth is modeled as particles and the effects of 
 I'm interested in the paper on learning cloth parameters from video, then reapplying them to cloth simulations. The resulting video is pretty realistic, meaning the parameters have a great impact on perceived cloth qualities.
 
 2.26
+Today our TA introduced us to different methods to calculate rigid body collisions--impulse based, constraint based, and penalty based. I was a bit surprised by the complexity of restitution calculation, and the relative simplicity of the constraint and penalty assumptions: speed and acceleration should both be 0 at surface, which makes sense; force should be applied based on potential penetration--both depth and velocity, which makes sense.
